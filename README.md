@@ -1,91 +1,136 @@
-# Bible Data - 60 versi (scrape BibleGateway)
+# bible-data
 
-Teks Alkitab lengkap untuk 60 terjemahan, discrape per-pasal dari BibleGateway.com.
+Dataset Alkitab multi-terjemahan untuk aplikasi **Android** (dan klien lain), diambil
+dari BibleGateway satu pasal per request, lalu dinormalisasi ke satu kontrak JSON yang
+siap di-*host* di CDN.
 
-- Versi: 60
-- Bahasa: 6
-- Pasal: 69481
-- Ayat: 1851173
+Repo ini berisi **data + pipeline**; aplikasi Android-nya tidak ada di sini.
+Kontrak output: [`SCHEMA.md`](SCHEMA.md). Cara deploy: [`DEPLOY.md`](DEPLOY.md).
 
-## Versi
+---
 
-| Kode | Nama | Bahasa | Pasal | Ayat |
-|---|---|---|---:|---:|
-| AKJV | Authorized (King James) Version (AKJV) | Inggris | 1189 | 31101 |
-| AMP | Amplified Bible (AMP) | Inggris | 1189 | 31080 |
-| AMPC | Amplified Bible, Classic Edition (AMPC) | Inggris | 1189 | 31087 |
-| ASND | Ang Salita ng Dios (Tagalog Contemporary Bible) (ASND) | Tagalog | 1189 | 34325 |
-| ASV | American Standard Version (ASV) | Inggris | 1189 | 31086 |
-| CCB | Chinese Contemporary Bible (Simplified) (CCB) | Mandarin | 1189 | 44194 |
-| CCBT | Chinese Contemporary Bible (Traditional) (CCBT) | Mandarin | 1189 | 44194 |
-| CEB | Common English Bible (CEB) | Inggris | 1189 | 31055 |
-| CEV | Contemporary English Version (CEV) | Inggris | 1189 | 28963 |
-| CSB | Christian Standard Bible (CSB) | Inggris | 1189 | 31051 |
-| CSBA | Christian Standard Bible Anglicised (CSBA) | Inggris | 1189 | 31051 |
-| CST | Nueva Versión Internacional (Castellano) | Spanyol | 1189 | 31042 |
-| DARBY | DARBY | Inggris | 1189 | 31099 |
-| DHH | Dios Habla Hoy | Spanyol | 1189 | 30744 |
-| DRA | Douay-Rheims 1899 American Edition (DRA) | Inggris | 1189 | 31226 |
-| EASY | EasyEnglish Bible (EASY) | Inggris | 1189 | 30939 |
-| ESV | English Standard Version (ESV) | Inggris | 1189 | 31081 |
-| ESVUK | English Standard Version Anglicised (ESVUK) | Inggris | 1189 | 31081 |
-| GW | GOD’S WORD Translation (GW) | Inggris | 1189 | 31063 |
-| HCSB | Holman Christian Standard Bible (HCSB) | Inggris | 1189 | 31064 |
-| ICB | International Children’s Bible (ICB) | Inggris | 1189 | 30922 |
-| ISV | International Standard Version (ISV) | Inggris | 1189 | 31072 |
-| JBS | Biblia del Jubileo | Spanyol | 1189 | 31102 |
-| KJ21 | 21st Century King James Version (KJ21) | Inggris | 1189 | 31069 |
-| KJV | King James Version (KJV) | Inggris | 1189 | 31102 |
-| LBLA | La Biblia de las Américas | Spanyol | 1189 | 31103 |
-| LEB | Lexham English Bible (LEB) | Inggris | 1189 | 31073 |
-| LSB | Legacy Standard Bible (LSB) | Inggris | 1189 | 31085 |
-| MEV | Modern English Version (MEV) | Inggris | 1189 | 31088 |
-| MSG | The Message (MSG) | Inggris | 1189 | 12795 |
-| NABRE | New American Bible (Revised Edition) (NABRE) | Inggris | 1188 | 31197 |
-| NASB | New American Standard Bible (NASB) | Inggris | 1189 | 31076 |
-| NASB1995 | New American Standard Bible 1995 (NASB1995) | Inggris | 1189 | 31085 |
-| NBLA | Nueva Biblia de las Américas | Spanyol | 1189 | 31103 |
-| NET | New English Translation (NET Bible) | Inggris | 1189 | 31055 |
-| NIRV | New International Reader's Version (NIRV) | Inggris | 1189 | 31066 |
-| NIV | New International Version (NIV) | Inggris | 1189 | 31069 |
-| NIVUK | New International Version - UK (NIVUK) | Inggris | 1189 | 31068 |
-| NKJV | New King James Version (NKJV) | Inggris | 1189 | 31097 |
-| NLT | New Living Translation (NLT) | Inggris | 1189 | 31017 |
-| NRSVA | New Revised Standard Version, Anglicised (NRSVA) | Inggris | 1189 | 31068 |
-| NRSVACE | New Revised Standard Version, Anglicised Catholic Edition (NRSVACE) | Inggris | 1189 | 31140 |
-| NRSVCE | New Revised Standard Version Catholic Edition (NRSVCE) | Inggris | 1189 | 31141 |
-| NRSVUE | New Revised Standard Version Updated Edition (NRSVUE) | Inggris | 1189 | 31068 |
-| NTV | Nueva Traducción Viviente | Spanyol | 1189 | 31064 |
-| NUB | nuBibeln (Swedish Contemporary Bible) (NUB) | Swedia | 1189 | 47749 |
-| NVI | Nueva Versión Internacional | Spanyol | 1189 | 31082 |
-| PDT | Palabra de Dios para Todos | Spanyol | 1189 | 31068 |
-| PHILLIPS | PHILLIPS | Inggris | 260 | 2935 |
-| RSV | Revised Standard Version (RSV) | Inggris | 1189 | 31074 |
-| RSVCE | Revised Standard Version Catholic Edition (RSVCE) | Inggris | 1189 | 31085 |
-| RVC | Reina Valera Contemporánea | Spanyol | 1189 | 31104 |
-| RVR1960 | Reina-Valera 1960 | Spanyol | 1189 | 31104 |
-| TLA | Traducción en Lenguaje Actual | Spanyol | 1189 | 26655 |
-| TNCV | Thai New Contemporary Bible (TNCV) | Thai | 1189 | 48730 |
-| VOICE | VOICE | Inggris | 1189 | 30191 |
-| WE | Worldwide English (New Testament) (WE) | Inggris | 260 | 7839 |
-| WEB | World English Bible (WEB) | Inggris | 1189 | 31103 |
-| WYC | Wycliffe Bible (WYC) | Inggris | 1189 | 31101 |
-| YLT | Young's Literal Translation (YLT) | Inggris | 1189 | 31102 |
+## Peta repositori
 
-## Isi
-- `data/<KODE>.jsonl` - satu baris per pasal: `{"version","book","chapter","verses":[{"verse","text"}]}`
-- `frontend/<KODE>.json.gz` - versi kompak untuk Cloudflare Worker: `{version, books:[{name, chapters:{"<n>":[[verse,text],...]}}]}` (chapters berupa objek, bukan array)
-- `data/versions_60.json` - katalog kode, nama, bahasa
-- `scrape_bible_bg.py` - downloader seluruh Alkitab (checkpoint per pasal)
-- `biblegateway.py` - scraper per-ayat / keyword (format mengikuti kontrak Actor Apify)
+```text
+data/                  # SUMBER (commit ini)
+├── <KODE>.jsonl       # satu baris per pasal: {version,book,chapter,verses[]}
+├── versions_all.json  # katalog 233 versi BibleGateway + kode bahasa
+└── ...                # versi lain menyusul
 
-## Catatan hak cipta
-Hak cipta teks tiap terjemahan milik penerbitnya masing-masing. Data disimpan untuk keperluan riset, pengembangan, dan pemakaian pribadi.
+frontend/              # ekspor lama untuk worker HTML (chapters = objek)
+bibles_bg/             # dump mentah pertama (di .gitignore)
+audio/                 # KJV + NKJV MP3 (pemakaian pribadi, di .gitignore)
 
-## Bahasa
-- Inggris: 44 versi
-- Spanyol: 11 versi
-- Mandarin: 2 versi
-- Tagalog: 1 versi
-- Swedia: 1 versi
-- Thai: 1 versi
+pipeline/              # KONVERSI
+├── biblekit/
+│   ├── canon.py       # 66 kitab: id, USFM, testament, pasal, alias, nama id/es
+│   ├── model.py       # normalisasi nama kitab + resolver
+│   ├── sources/       # PARSER INPUT per format
+│   │   ├── gateway_jsonl.py
+│   │   └── frontend_gz.py
+│   └── build.py       # NORMALISASI + VALIDASI + GENERATOR + CLI
+├── verify_dist.py     # audit hasil: hash, urutan, hitungan, integritas GZIP
+└── prepare_deploy.py  # tambah _headers, robots.txt, manifest.json ke dist/
+
+scrape_all.py          # inti scraper (parse DOM, range pasal, append resume)
+scrape_versions.py     # CLI: scrape semua versi yang belum ada di data/
+repair_fetch.py        # util re-fetch satu pasal (dipakai saat repair data)
+```
+
+`dist/` dan `bibles_bg/` tidak di-commit: keduanya artefak yang bisa dibuat ulang.
+
+---
+
+## Build dataset
+
+Butuh Python 3.8+ (tanpa dependensi untuk pipeline; `bs4`+`lxml` hanya untuk scraper).
+
+```bash
+# semua terjemahan yang ada di data/
+python3 -m pipeline.biblekit.build --src data --out dist --report dist/_report.json
+
+# sebagian, JSON cantik untuk inspeksi
+python3 -m pipeline.biblekit.build --src data --out dist --pretty --only kjv,esv
+
+# tanpa bundel offline
+python3 -m pipeline.biblekit.build --src data --out dist --no-bundle
+
+# audit hasil (harus "problems: 0")
+python3 pipeline/verify_dist.py
+
+# siapkan file deploy (_headers, robots.txt, manifest.json)
+python3 pipeline/prepare_deploy.py dist
+```
+
+Output:
+
+```text
+dist/
+├── translations.json          # katalog semua terjemahan
+├── manifest.json              # ringkasan build (file, byte, pasal, ayat)
+├── _headers                   # cache-control untuk CDN
+├── robots.txt
+└── {code}/
+    ├── index.json             # daftar kitab + size_bytes + sha256
+    ├── books/{CODE}.json      # isi kitab (pasal & ayat terurut)
+    └── full.jsonl.gz          # bundel offline, 1 baris per pasal
+```
+
+Detail kontrak (field, tipe, aturan urutan, strategi cache Android): **`SCHEMA.md`**.
+
+---
+
+## Scrape / menambah versi
+
+```bash
+# lihat versi yang belum ada di data/
+python3 scrape_versions.py --list
+
+# scrape semua sisanya (6 worker, jeda 0.25 dtk per potongan)
+WORKERS=6 DELAY=0.25 python3 scrape_versions.py
+
+# satu versi saja
+python3 scrape_versions.py --only NIV,NKJV
+```
+
+Cara kerja:
+
+- Tiap request meminta **rentang hingga 16 pasal** (`search=Genesis 1-16`), jadi satu
+  Alkitab penuh ≈ 70–90 request, bukan 1.189. BibleGateway memotong di ±500 ayat,
+  scraper melanjutkan otomatis dari pasal terakhir yang didapat.
+- Kitab yang tidak ada di versi itu akan 404 → dicatat `unavailable_books`, bukan error.
+- Hasil **di-append** ke `data/<KODE>.jsonl` per pasal; kalau proses mati, jalankan
+  ulang perintah yang sama dan ia melanjutkan dari pasal yang belum ada.
+- Kecepatan: `WORKERS` (paralel per versi), `DELAY` (jeda per potongan).
+
+Setelah scrape selesai → `pipeline.biblekit.build` → `verify_dist.py` → deploy.
+
+---
+
+## Deploy
+
+Lihat [`DEPLOY.md`](DEPLOY.md). Ringkas:
+
+```bash
+python3 -m pipeline.biblekit.build --src data --out dist --report dist/_report.json
+python3 pipeline/verify_dist.py
+python3 pipeline/prepare_deploy.py dist
+npx wrangler pages deploy dist --project-name bible-data
+```
+
+Live sekarang: **https://bible-data-eob.pages.dev** (74/233 versi, sisanya di-crawl
+bertahap oleh `pipeline/queue_daemon.sh` yang juga rebuild + redeploy tiap batch).
+App memakai `https://<domain>/translations.json` sebagai entrypoint; semua path lain
+relatif terhadapnya.
+
+---
+
+## Hak cipta
+
+Teks tiap terjemahan berhak cipta milik penerbitnya masing-masing; yang domain publik
+(KJV, ASV, WEB, YLT, DARBY, WYC, DRA) bebas. Dataset ini di-*scrape* untuk keperluan
+riset/pengembangan dan dipakai sebagai sumber data aplikasi baca pribadi.
+
+Rekaman audio KJV/NKJV di `audio/` adalah ℗ Hosanna/Faith Comes By Hearing, lisensi
+**pemakaian pribadi** — tidak boleh di-*host* ulang untuk banyak pengguna, tidak masuk
+repo ini.

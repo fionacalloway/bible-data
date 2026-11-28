@@ -236,7 +236,7 @@ def build_translation(trans, out_dir, pretty, names, write_bundle=True):
 
 def load_catalog(src_dir):
     """Read versions_60.json (or translations.json) into an ordered list of dicts."""
-    for name in ("versions_60.json", "translations.json", "catalog.json"):
+    for name in ("versions_all.json", "versions_60.json", "translations.json", "catalog.json"):
         path = os.path.join(src_dir, name)
         if os.path.exists(path):
             with open(path, encoding="utf-8") as fh:
@@ -277,7 +277,7 @@ def main(argv=None):
         names = display_names(lang)
         info = build_translation(trans, args.out, args.pretty, names, not args.no_bundle)
         report[code] = info
-        entries.append({k: v for k, v in info.items() if k not in ("warnings", "errors", "dropped_empty")})
+        entries.append({k: v for k, v in info.items() if k not in ("warnings", "errors", "dropped_empty", "merged_fragments")})
         print(
             "%-10s books=%-2d chapters=%-5d verses=%-6d warn=%d err=%d empty=%d"
             % (code, info["books_count"], info["chapters_count"], info["verses_count"],

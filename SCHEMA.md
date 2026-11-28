@@ -419,3 +419,59 @@ python3 pipeline/verify_dist.py
 - MSG punya 66 kitab tetapi hanya 12.795 ayat bertanda (versifikasi parafrase
   menghilangkan nomor ayat pada banyak paragraf); jangan anggap celah = data hilang.
 - PHILLIPS dan WE adalah Perjanjian Baru saja (`books_count: 27`).
+
+---
+
+## 14. Arsitektur pipeline
+
+```text
+data/*.jsonl  ──┐
+                ├─► sources/gateway_jsonl.py ─┐
+frontend/*.gz ──┘                              ├─► normalize (build.py) ─► writers (build.py) ─► dist/
+data/versions_all.json (katalog) ──────────────┘
+```
+
+- **Parser input** (`pipeline/biblekit/sources/`): satu modul per format, hanya
+  membaca dan meng-yield `(nama_kitab, pasal, [{verse,text}])`. Tidak tahu soal
+  ID kanonik, tidak menulis file.
+- **Normalisasi** (`build.py:Translation.parse_source`): resolve nama kitab →
+  `book_id`, merge fragmen ayat dobel, buang teks kosong, urutkan.
+- **Validasi** (`validate()`): celah pasal, kitab hilang, pasal kosong → warning;
+  nama kitab tak dikenal, duplikat → error.
+- **Generator** (`book_payload`, `bundle_lines`, `write_file`): bentuk JSON
+  final, minified/pretty, GZIP deterministik (`mtime=0`), sha256 per file.
+- **Auditor** (`pipeline/verify_dist.py`): baca ulang `dist/` dan bandingkan
+  dengan katalog — hash, ukuran, urutan, integritas GZIP.
+
+Untuk menambah format sumber (mis. USFM, OSIS, CSV): buat modul di `sources/`
+yang meng-yield tuple yang sama, lalu daftarkan di
+`sources/__init__.py:PARSERS`. Generator dan kontrak tidak perlu disentuh.
+
+## 15. Bahasa & kode terjemahan
+
+- `code` di `translations.json` = kode terjemahan BibleGateway huruf kecil
+  (`kjv`, `nkjv`, `rvr1960`, `ccb`), unik dan dipakai sebagai nama folder.
+- `language` = kode bahasa huruf kecil. Untuk 233 versi katalog, nilainya
+  diambil dari kode bahasa BibleGateway; mayoritas ISO 639-1 (`en`, `es`, `zh`,
+  `id`), selebihnya ISO 639-3 (`cco`, `kek`, `usp`, `twi`, `grc`, …).
+  Nama kitab lokal tersedia `en`, `id`, `es`; bahasa lain memakai
+  nama Inggris sampai daftar lokal ditambahkan di `canon.LOCALIZED`.
+
+## 16. Hosting
+
+`dist/` sengaja tidak di-commit. Hosting yang dipakai: **Cloudflare Pages**
+(`https://bible-data-eob.pages.dev`), 20.000 file per deployment, 25 MiB per file,
+tanpa biaya egress. `_headers` di akar `dist/` mengatur CORS (`Access-Control-Allow-Origin: *`)
+dan tipe konten.
+
+Catatan cache: Pages mengirim aset dengan `Cache-Control: public, max-age=0, must-revalidate`
+plus **ETag** kuat. Nilai `Cache-Control` kustom di `_headers` tidak dipakai untuk aset
+statis, jadi aplikasi tidak boleh mengandalkan umur cache HTTP. Strategi yang dipakai:
+HTTP hanya untuk revalidasi (304), cache nyata di aplikasi memakai **sha256** per kitab
+dari `index.json`.
+
+Prosedur lengkap (build → audit → deploy → verifikasi → rollback):
+lihat `DEPLOY.md`.
+Aplikasi Android memakai `translations.json` sebagai entrypoint dan menyusun URL
+relatif dari `index_file` / `offline_bundle` di dalamnya, jadi pindah domain cukup
+mengganti satu konstanta.
