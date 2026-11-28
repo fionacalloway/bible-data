@@ -1,0 +1,302 @@
+[
+ {
+  "code": "AKJV",
+  "name": "Authorized (King James) Version (AKJV)",
+  "lang": "Inggris"
+ },
+ {
+  "code": "AMP",
+  "name": "Amplified Bible (AMP)",
+  "lang": "Inggris"
+ },
+ {
+  "code": "AMPC",
+  "name": "Amplified Bible, Classic Edition (AMPC)",
+  "lang": "Inggris"
+ },
+ {
+  "code": "ASND",
+  "name": "Ang Salita ng Dios (Tagalog Contemporary Bible) (ASND)",
+  "lang": "Tagalog"
+ },
+ {
+  "code": "ASV",
+  "name": "American Standard Version (ASV)",
+  "lang": "Inggris"
+ },
+ {
+  "code": "CCB",
+  "name": "Chinese Contemporary Bible (Simplified) (CCB)",
+  "lang": "Mandarin"
+ },
+ {
+  "code": "CCBT",
+  "name": "Chinese Contemporary Bible (Traditional) (CCBT)",
+  "lang": "Mandarin"
+ },
+ {
+  "code": "CEB",
+  "name": "Common English Bible (CEB)",
+  "lang": "Inggris"
+ },
+ {
+  "code": "CEV",
+  "name": "Contemporary English Version (CEV)",
+  "lang": "Inggris"
+ },
+ {
+  "code": "CSB",
+  "name": "Christian Standard Bible (CSB)",
+  "lang": "Inggris"
+ },
+ {
+  "code": "CSBA",
+  "name": "Christian Standard Bible Anglicised (CSBA)",
+  "lang": "Inggris"
+ },
+ {
+  "code": "CST",
+  "name": "Nueva Versión Internacional (Castellano)",
+  "lang": "Spanyol"
+ },
+ {
+  "code": "DARBY",
+  "name": "DARBY",
+  "lang": "Inggris"
+ },
+ {
+  "code": "DHH",
+  "name": "Dios Habla Hoy",
+  "lang": "Spanyol"
+ },
+ {
+  "code": "DRA",
+  "name": "Douay-Rheims 1899 American Edition (DRA)",
+  "lang": "Inggris"
+ },
+ {
+  "code": "EASY",
+  "name": "EasyEnglish Bible (EASY)",
+  "lang": "Inggris"
+ },
+ {
+  "code": "ESV",
+  "name": "English Standard Version (ESV)",
+  "lang": "Inggris"
+ },
+ {
+  "code": "ESVUK",
+  "name": "English Standard Version Anglicised (ESVUK)",
+  "lang": "Inggris"
+ },
+ {
+  "code": "GW",
+  "name": "GOD’S WORD Translation (GW)",
+  "lang": "Inggris"
+ },
+ {
+  "code": "HCSB",
+  "name": "Holman Christian Standard Bible (HCSB)",
+  "lang": "Inggris"
+ },
+ {
+  "code": "ICB",
+  "name": "International Children’s Bible (ICB)",
+  "lang": "Inggris"
+ },
+ {
+  "code": "ISV",
+  "name": "International Standard Version (ISV)",
+  "lang": "Inggris"
+ },
+ {
+  "code": "JBS",
+  "name": "Biblia del Jubileo",
+  "lang": "Spanyol"
+ },
+ {
+  "code": "KJ21",
+  "name": "21st Century King James Version (KJ21)",
+  "lang": "Inggris"
+ },
+ {
+  "code": "KJV",
+  "name": "King James Version (KJV)",
+  "lang": "Inggris"
+ },
+ {
+  "code": "LBLA",
+  "name": "La Biblia de las Américas",
+  "lang": "Spanyol"
+ },
+ {
+  "code": "LEB",
+  "name": "Lexham English Bible (LEB)",
+  "lang": "Inggris"
+ },
+ {
+  "code": "LSB",
+  "name": "Legacy Standard Bible (LSB)",
+  "lang": "Inggris"
+ },
+ {
+  "code": "MEV",
+  "name": "Modern English Version (MEV)",
+  "lang": "Inggris"
+ },
+ {
+  "code": "MSG",
+  "name": "The Message (MSG)",
+  "lang": "Inggris"
+ },
+ {
+  "code": "NABRE",
+  "name": "New American Bible (Revised Edition) (NABRE)",
+  "lang": "Inggris"
+ },
+ {
+  "code": "NASB",
+  "name": "New American Standard Bible (NASB)",
+  "lang": "Inggris"
+ },
+ {
+  "code": "NASB1995",
+  "name": "New American Standard Bible 1995 (NASB1995)",
+  "lang": "Inggris"
+ },
+ {
+  "code": "NBLA",
+  "name": "Nueva Biblia de las Américas",
+  "lang": "Spanyol"
+ },
+ {
+  "code": "NET",
+  "name": "New English Translation (NET Bible)",
+  "lang": "Inggris"
+ },
+ {
+  "code": "NIRV",
+  "name": "New International Reader's Version (NIRV)",
+  "lang": "Inggris"
+ },
+ {
+  "code": "NIV",
+  "name": "New International Version (NIV)",
+  "lang": "Inggris"
+ },
+ {
+  "code": "NIVUK",
+  "name": "New International Version - UK (NIVUK)",
+  "lang": "Inggris"
+ },
+ {
+  "code": "NKJV",
+  "name": "New King James Version (NKJV)",
+  "lang": "Inggris"
+ },
+ {
+  "code": "NLT",
+  "name": "New Living Translation (NLT)",
+  "lang": "Inggris"
+ },
+ {
+  "code": "NRSVA",
+  "name": "New Revised Standard Version, Anglicised (NRSVA)",
+  "lang": "Inggris"
+ },
+ {
+  "code": "NRSVACE",
+  "name": "New Revised Standard Version, Anglicised Catholic Edition (NRSVACE)",
+  "lang": "Inggris"
+ },
+ {
+  "code": "NRSVCE",
+  "name": "New Revised Standard Version Catholic Edition (NRSVCE)",
+  "lang": "Inggris"
+ },
+ {
+  "code": "NRSVUE",
+  "name": "New Revised Standard Version Updated Edition (NRSVUE)",
+  "lang": "Inggris"
+ },
+ {
+  "code": "NTV",
+  "name": "Nueva Traducción Viviente",
+  "lang": "Spanyol"
+ },
+ {
+  "code": "NUB",
+  "name": "nuBibeln (Swedish Contemporary Bible) (NUB)",
+  "lang": "Swedia"
+ },
+ {
+  "code": "NVI",
+  "name": "Nueva Versión Internacional",
+  "lang": "Spanyol"
+ },
+ {
+  "code": "PDT",
+  "name": "Palabra de Dios para Todos",
+  "lang": "Spanyol"
+ },
+ {
+  "code": "PHILLIPS",
+  "name": "PHILLIPS",
+  "lang": "Inggris"
+ },
+ {
+  "code": "RSV",
+  "name": "Revised Standard Version (RSV)",
+  "lang": "Inggris"
+ },
+ {
+  "code": "RSVCE",
+  "name": "Revised Standard Version Catholic Edition (RSVCE)",
+  "lang": "Inggris"
+ },
+ {
+  "code": "RVC",
+  "name": "Reina Valera Contemporánea",
+  "lang": "Spanyol"
+ },
+ {
+  "code": "RVR1960",
+  "name": "Reina-Valera 1960",
+  "lang": "Spanyol"
+ },
+ {
+  "code": "TLA",
+  "name": "Traducción en Lenguaje Actual",
+  "lang": "Spanyol"
+ },
+ {
+  "code": "TNCV",
+  "name": "Thai New Contemporary Bible (TNCV)",
+  "lang": "Thai"
+ },
+ {
+  "code": "VOICE",
+  "name": "VOICE",
+  "lang": "Inggris"
+ },
+ {
+  "code": "WE",
+  "name": "Worldwide English (New Testament) (WE)",
+  "lang": "Inggris"
+ },
+ {
+  "code": "WEB",
+  "name": "World English Bible (WEB)",
+  "lang": "Inggris"
+ },
+ {
+  "code": "WYC",
+  "name": "Wycliffe Bible (WYC)",
+  "lang": "Inggris"
+ },
+ {
+  "code": "YLT",
+  "name": "Young's Literal Translation (YLT)",
+  "lang": "Inggris"
+ }
+]

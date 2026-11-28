@@ -10,9 +10,10 @@ import json, os, re, ssl, threading, time, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
 OUT_DIR = "/root/bible/bibles_bg"
-VERSIONS = ["KJV", "ASV", "WEB", "YLT", "DARBY", "WYC", "DRA"]
-DELAY = 0.7          # per worker between requests
-WORKERS = 3
+import sys, os
+VERSIONS = sys.argv[1:] or ["KJV", "ASV", "WEB", "YLT", "DARBY", "WYC", "DRA"]
+DELAY = float(os.environ.get("DELAY", 0.7))   # per worker between requests
+WORKERS = int(os.environ.get("WORKERS", 3))
 
 # (name for BibleGateway URL, chapters) — protestant canon, 66 books
 BOOKS = [
@@ -40,9 +41,10 @@ UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.3
 LOCK = None  # set in main
 
 VERPAT = re.compile(
-    r'<span id="en-[^"]+" class="text [^"]+?-(\d+)"'
-    r'(.*?)(?=<span id="en-|<div class="crossreferences|<div class="footnotes|'
-    r'passage-other-trans|Read full chapter|View more titles|Font Size|$)', re.S)
+    r'<span([^>]*\bclass="text [^"]*[" ][^>]*)>'
+    r'([\s\S]*?)'
+    r'(?=<span[^>]*\bclass="text |<div class="crossreferences|<div class="footnotes|'
+    r'passage-other-trans|Read full chapter|View more titles|Font Size|$)')
 
 
 def fetch(url, retries=4):
@@ -58,9 +60,12 @@ def fetch(url, retries=4):
 
 
 def clean_text(body):
+    # verse span may sit inside a section heading (NIV/dll): drop everything up to the last </hN>
+    if re.search(r"</h[1-6]>", body, re.I):
+        body = re.sub(r"^[\s\S]*</h[1-6]>", " ", body, flags=re.I)
     body = re.sub(r'<span class="chapternum">.*?</span>', " ", body, flags=re.S)
     body = re.sub(r"<sup\b.*?</sup>", " ", body, flags=re.S | re.I)
-    body = re.sub(r"<h[1-4]\b.*?</h[1-4]>", " ", body, flags=re.S | re.I)
+    body = re.sub(r"<h[1-6]\b.*?</h[1-6]>", " ", body, flags=re.S | re.I)
     for m in TAIL_JUNK:
         j = body.find(m)
         if j > 0:
@@ -68,7 +73,7 @@ def clean_text(body):
     txt = re.sub(r"<[^>]+>", " ", body)
     txt = H.unescape(txt)
     txt = re.sub(r"\(\s+", "(", txt)
-    txt = re.sub(r"^[^A-Za-z0-9\"'(\[]+\s*", "", txt)  # leading '> ' artifacts
+    txt = re.sub(r"^[^\w\"'(\[]+", "", txt)  # leading '> ' artifacts (unicode-safe)
     return re.sub(r"\s+", " ", txt).strip()
 
 
@@ -85,7 +90,30 @@ def scrape_chapter(version, book, chapter):
             seg = seg[:j]
     verses = []
     for m in VERPAT.finditer(seg):
-        verses.append({"verse": int(m.group(1)), "text": clean_text(m.group(2))})
+        body = m.group(2)
+        # section-heading span (no versenum, immediately followed by </hN>) -> skip
+        if "versenum" not in body and re.match(r"\s*</h[1-6]>", seg[m.end():m.end() + 12]):
+            continue
+        txt = clean_text(body)
+        if not txt:
+            continue
+        vm = re.search(r'<sup[^>]*class="versenum"[^>]*>([\s\S]*?)</sup>', body)
+        if vm:
+            nums = re.findall(r"\d+", re.sub(r"<[^>]+>", "", vm.group(1)))
+            # combined verse labels ("23-24") -> keep first number; the rest share the text
+            v = int(nums[0]) if nums else None
+        else:
+            v = verses[-1]["verse"] if verses else None
+        if v is None:
+            cm = re.search(r'class="text [^"]*?(\d+)"', m.group(1))
+            if not cm:
+                continue
+            v = int(cm.group(1))
+        if verses and v == verses[-1]["verse"]:
+            # poetic/paragraph continuation of the same verse (NVI/TLA/DHH style)
+            verses[-1]["text"] = (verses[-1]["text"] + " " + txt).strip()
+        else:
+            verses.append({"verse": v, "text": txt})
     if not verses:
         raise ValueError("no verses parsed")
     return verses
