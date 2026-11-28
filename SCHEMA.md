@@ -416,4 +416,6 @@ python3 pipeline/verify_dist.py
   Inggris sampai daftar lokal ditambahkan di `canon.LOCALIZED`.
 - NABRE hanya 3 pasal Maleakhi (BG menggabungkan 3:19–24 ke pasal 3); jumlah
   pasal di `index.json` mencerminkan kenyataan itu, bukan kanon 4 pasal.
-- MSG, PHILLIPS, WE adalah Perjanjian Baru saja (`books_count: 27`).
+- MSG punya 66 kitab tetapi hanya 12.795 ayat bertanda (versifikasi parafrase
+  menghilangkan nomor ayat pada banyak paragraf); jangan anggap celah = data hilang.
+- PHILLIPS dan WE adalah Perjanjian Baru saja (`books_count: 27`).
