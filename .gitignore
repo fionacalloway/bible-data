@@ -8,6 +8,7 @@ bb_flow_state.json
 bb_screen.png
 bibles_bg/
 camo.py
+dist/
 eng_bibles.json
 fc_recon.cjs
 mp3_download.js
