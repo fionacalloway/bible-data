@@ -1,0 +1,1400 @@
+[
+{
+"code": "ABTAG1978",
+"name": "Ang Biblia (1978)",
+"lang": "tl",
+"lang_label": "Tagalog (TL)"
+},
+{
+"code": "ABTAG2001",
+"name": "Ang Biblia, 2001",
+"lang": "tl",
+"lang_label": "Tagalog (TL)"
+},
+{
+"code": "ADB1905",
+"name": "Ang Dating Biblia (1905)",
+"lang": "tl",
+"lang_label": "Tagalog (TL)"
+},
+{
+"code": "AKJV",
+"name": "Authorized (King James) Version",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "ALB",
+"name": "Albanian Bible",
+"lang": "sq",
+"lang_label": "Shqip (SQ)"
+},
+{
+"code": "AMD",
+"name": "Alkitab Mudah Dibaca",
+"lang": "id",
+"lang_label": "Indonesia, bahasa (ID)"
+},
+{
+"code": "AMP",
+"name": "Amplified Bible",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "AMPC",
+"name": "Amplified Bible, Classic Edition",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "AMU",
+"name": "Amuzgo de Guerrero",
+"lang": "amu",
+"lang_label": "Amuzgo de Guerrero (AMU)"
+},
+{
+"code": "APSD-CEB",
+"name": "Ang Pulong Sa Dios",
+"lang": "ceb",
+"lang_label": "Cebuano (CEB)"
+},
+{
+"code": "ARC",
+"name": "Almeida Revista e Corrigida 2009",
+"lang": "pt",
+"lang_label": "Português (PT)"
+},
+{
+"code": "ASND",
+"name": "Ang Salita ng Dios (Tagalog Contemporary Bible)",
+"lang": "tl",
+"lang_label": "Tagalog (TL)"
+},
+{
+"code": "ASV",
+"name": "American Standard Version",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "B21",
+"name": "Bible 21",
+"lang": "cs",
+"lang_label": "Čeština (CS)"
+},
+{
+"code": "BB",
+"name": "BasisBijbel",
+"lang": "nl",
+"lang_label": "Nederlands (NL)"
+},
+{
+"code": "BD2011",
+"name": "Bản Dịch 2011",
+"lang": "vi",
+"lang_label": "Tiêng Viêt (VI)"
+},
+{
+"code": "BDG",
+"name": "La Bibbia della Gioia",
+"lang": "it",
+"lang_label": "Italiano (IT)"
+},
+{
+"code": "BDS",
+"name": "La Bible du Semeur",
+"lang": "fr",
+"lang_label": "Français (FR)"
+},
+{
+"code": "BERV",
+"name": "Bengali: পবিত্র বাইবেল",
+"lang": "bn",
+"lang_label": "বাংলা (BN)"
+},
+{
+"code": "BG1940",
+"name": "1940 Bulgarian Bible",
+"lang": "bg",
+"lang_label": "Български (BG)"
+},
+{
+"code": "BLP",
+"name": "La Palabra (España)",
+"lang": "es",
+"lang_label": "Español (ES)"
+},
+{
+"code": "BLPH",
+"name": "La Palabra (Hispanoamérica)",
+"lang": "es",
+"lang_label": "Español (ES)"
+},
+{
+"code": "BOB",
+"name": "Библия, синодално издание",
+"lang": "bg",
+"lang_label": "Български (BG)"
+},
+{
+"code": "BPB",
+"name": "Библия, ревизирано издание",
+"lang": "bg",
+"lang_label": "Български (BG)"
+},
+{
+"code": "BPH",
+"name": "Bibelen på hverdagsdansk",
+"lang": "da",
+"lang_label": "Dansk (DA)"
+},
+{
+"code": "BPT",
+"name": "Vietnamese Bible: Easy-to-Read Version",
+"lang": "vi",
+"lang_label": "Tiêng Viêt (VI)"
+},
+{
+"code": "BRG",
+"name": "BRG Bible",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "BULG",
+"name": "Bulgarian Bible",
+"lang": "bg",
+"lang_label": "Български (BG)"
+},
+{
+"code": "BWM",
+"name": "Beibl William Morgan",
+"lang": "cy",
+"lang_label": "Cymraeg (CY)"
+},
+{
+"code": "BYO",
+"name": "Bíbélì Mímọ́ Yorùbá Òde Òn",
+"lang": "yo",
+"lang_label": "Yorùbá (YO)"
+},
+{
+"code": "CARS",
+"name": "Священное Писание (Восточный Перевод)",
+"lang": "ru",
+"lang_label": "Русский (RU)"
+},
+{
+"code": "CARSA",
+"name": "Священное Писание (Восточный перевод), версия с «Аллахом»",
+"lang": "ru",
+"lang_label": "Русский (RU)"
+},
+{
+"code": "CARST",
+"name": "Священное Писание (Восточный перевод), версия для Таджикистана",
+"lang": "ru",
+"lang_label": "Русский (RU)"
+},
+{
+"code": "CBT",
+"name": "Библия, нов превод от оригиналните езици (с неканоничните книги)",
+"lang": "bg",
+"lang_label": "Български (BG)"
+},
+{
+"code": "CCB",
+"name": "Chinese Contemporary Bible (Simplified)",
+"lang": "zh",
+"lang_label": "汉语 (ZH)"
+},
+{
+"code": "CCBT",
+"name": "Chinese Contemporary Bible (Traditional)",
+"lang": "zh",
+"lang_label": "汉语 (ZH)"
+},
+{
+"code": "CCL",
+"name": "Mawu a Mulungu mu Chichewa Chalero",
+"lang": "ny",
+"lang_label": "Chichewa (NY)"
+},
+{
+"code": "CCO",
+"name": "Chinanteco de Comaltepec",
+"lang": "cco",
+"lang_label": "Chinanteco de Comaltepec (CCO)"
+},
+{
+"code": "CEB",
+"name": "Common English Bible",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "CEI",
+"name": "Conferenza Episcopale Italiana",
+"lang": "it",
+"lang_label": "Italiano (IT)"
+},
+{
+"code": "CEV",
+"name": "Contemporary English Version",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "CHR",
+"name": "Cherokee New Testament",
+"lang": "chr",
+"lang_label": "ᏣᎳᎩ ᎦᏬᏂᎯᏍ (CHR)"
+},
+{
+"code": "CJB",
+"name": "Complete Jewish Bible",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "CKW",
+"name": "Cakchiquel Occidental",
+"lang": "ckw",
+"lang_label": "Cakchiquel Occidental (CKW)"
+},
+{
+"code": "CNVS",
+"name": "Chinese New Version (Simplified)",
+"lang": "zh",
+"lang_label": "汉语 (ZH)"
+},
+{
+"code": "CNVT",
+"name": "Chinese New Version (Traditional)",
+"lang": "zh",
+"lang_label": "汉语 (ZH)"
+},
+{
+"code": "CRO",
+"name": "Knijga O Kristu",
+"lang": "hr",
+"lang_label": "Hrvatski (HR)"
+},
+{
+"code": "CSB",
+"name": "Christian Standard Bible",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "CSBA",
+"name": "Christian Standard Bible Anglicised",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "CSBS",
+"name": "Chinese Standard Bible (Simplified)",
+"lang": "zh",
+"lang_label": "汉语 (ZH)"
+},
+{
+"code": "CSBT",
+"name": "Chinese Standard Bible (Traditional)",
+"lang": "zh",
+"lang_label": "汉语 (ZH)"
+},
+{
+"code": "CST",
+"name": "Nueva Versión Internacional (Castilian)",
+"lang": "es",
+"lang_label": "Español (ES)"
+},
+{
+"code": "CUV",
+"name": "Chinese Union Version (Traditional)",
+"lang": "zh",
+"lang_label": "汉语 (ZH)"
+},
+{
+"code": "CUVMPS",
+"name": "Chinese Union Version Modern Punctuation (Simplified)",
+"lang": "zh",
+"lang_label": "汉语 (ZH)"
+},
+{
+"code": "CUVMPT",
+"name": "Chinese Union Version Modern Punctuation (Traditional)",
+"lang": "zh",
+"lang_label": "汉语 (ZH)"
+},
+{
+"code": "CUVS",
+"name": "Chinese Union Version (Simplified)",
+"lang": "zh",
+"lang_label": "汉语 (ZH)"
+},
+{
+"code": "DARBY",
+"name": "Darby Translation",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "DHH",
+"name": "Dios Habla Hoy",
+"lang": "es",
+"lang_label": "Español (ES)"
+},
+{
+"code": "DLNT",
+"name": "Disciples’ Literal New Testament",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "DN1933",
+"name": "Dette er Biblen på dansk",
+"lang": "da",
+"lang_label": "Dansk (DA)"
+},
+{
+"code": "DNB1930",
+"name": "Det Norsk Bibelselskap 1930",
+"lang": "no",
+"lang_label": "Norsk (NO)"
+},
+{
+"code": "DRA",
+"name": "Douay-Rheims 1899 American Edition",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "EASY",
+"name": "EasyEnglish Bible",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "EHV",
+"name": "Evangelical Heritage Version",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "ERV",
+"name": "Easy-to-Read Version",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "ERV-AR",
+"name": "Arabic Bible: Easy-to-Read Version",
+"lang": "ar",
+"lang_label": "العربية (AR)"
+},
+{
+"code": "ERV-AWA",
+"name": "Awadhi Bible: Easy-to-Read Version",
+"lang": "awa",
+"lang_label": "अवधी (AWA)"
+},
+{
+"code": "ERV-BG",
+"name": "Bulgarian New Testament: Easy-to-Read Version",
+"lang": "bg",
+"lang_label": "Български (BG)"
+},
+{
+"code": "ERV-HI",
+"name": "Hindi Bible: Easy-to-Read Version",
+"lang": "hi",
+"lang_label": "हिन्दी (HI)"
+},
+{
+"code": "ERV-HU",
+"name": "Hungarian Bible: Easy-to-Read Version",
+"lang": "hu",
+"lang_label": "Magyar (HU)"
+},
+{
+"code": "ERV-MR",
+"name": "Marathi Bible: Easy-to-Read Version",
+"lang": "mr",
+"lang_label": "मराठी (MR)"
+},
+{
+"code": "ERV-NE",
+"name": "Nepali Bible: Easy-to-Read Version",
+"lang": "ne",
+"lang_label": "नेपाली (NE)"
+},
+{
+"code": "ERV-OR",
+"name": "Odia Holy Bible: Easy-to-Read Version",
+"lang": "or",
+"lang_label": "ଓଡ଼ିଆ (OR)"
+},
+{
+"code": "ERV-PA",
+"name": "Punjabi Bible: Easy-to-Read Version",
+"lang": "pa",
+"lang_label": "ਪੰਜਾਬੀ (PA)"
+},
+{
+"code": "ERV-RU",
+"name": "Russian New Testament: Easy-to-Read Version",
+"lang": "ru",
+"lang_label": "Русский (RU)"
+},
+{
+"code": "ERV-SR",
+"name": "Serbian New Testament: Easy-to-Read Version",
+"lang": "sr",
+"lang_label": "Српски (SR)"
+},
+{
+"code": "ERV-TA",
+"name": "Tamil Bible: Easy-to-Read Version",
+"lang": "ta",
+"lang_label": "தமிழ் (TA)"
+},
+{
+"code": "ERV-TH",
+"name": "Thai New Testament: Easy-to-Read Version",
+"lang": "th",
+"lang_label": "ภาษาไทย (TH)"
+},
+{
+"code": "ERV-UK",
+"name": "Ukrainian Bible: Easy-to-Read Version",
+"lang": "uk",
+"lang_label": "Українська (UK)"
+},
+{
+"code": "ERV-UR",
+"name": "Urdu Bible: Easy-to-Read Version",
+"lang": "ur",
+"lang_label": "اردو (UR)"
+},
+{
+"code": "ERV-ZH",
+"name": "Chinese New Testament: Easy-to-Read Version",
+"lang": "zh",
+"lang_label": "汉语 (ZH)"
+},
+{
+"code": "ESV",
+"name": "English Standard Version",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "ESVUK",
+"name": "English Standard Version Anglicised",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "EXB",
+"name": "Expanded Bible",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "FSV",
+"name": "Ang Bagong Tipan: Filipino Standard Version",
+"lang": "tl",
+"lang_label": "Tagalog (TL)"
+},
+{
+"code": "GERV",
+"name": "Gujarati: પવિત્ર બાઈબલ",
+"lang": "gu",
+"lang_label": "ગુજરાતી (GU)"
+},
+{
+"code": "GNT",
+"name": "Good News Translation",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "GNV",
+"name": "1599 Geneva Bible",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "GW",
+"name": "GOD’S WORD Translation",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "HCSB",
+"name": "Holman Christian Standard Bible",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "HCV",
+"name": "Haitian Creole Version",
+"lang": "ht",
+"lang_label": "Kreyòl ayisyen (HT)"
+},
+{
+"code": "HHH",
+"name": "Habrit Hakhadasha/Haderekh",
+"lang": "he",
+"lang_label": "עברית (HE)"
+},
+{
+"code": "HLGN",
+"name": "Ang Pulong Sang Dios",
+"lang": "hil",
+"lang_label": "Ilonggo (HIL)"
+},
+{
+"code": "HNZ-RI",
+"name": "Hrvatski Novi Zavjet – Rijeka 2001",
+"lang": "hr",
+"lang_label": "Hrvatski (HR)"
+},
+{
+"code": "HOF",
+"name": "Hoffnung für Alle",
+"lang": "de",
+"lang_label": "Deutsch (DE)"
+},
+{
+"code": "HTB",
+"name": "Het Boek",
+"lang": "nl",
+"lang_label": "Nederlands (NL)"
+},
+{
+"code": "HWP",
+"name": "Hawai‘i Pidgin",
+"lang": "hwc",
+"lang_label": "Hawai‘i Pidgin (HWC)"
+},
+{
+"code": "ICB",
+"name": "International Children’s Bible",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "ICELAND",
+"name": "Icelandic Bible",
+"lang": "is",
+"lang_label": "Íslenska (IS)"
+},
+{
+"code": "ISV",
+"name": "International Standard Version",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "JAC",
+"name": "Jacalteco, Oriental",
+"lang": "jac",
+"lang_label": "Jacalteco, Oriental (JAC)"
+},
+{
+"code": "JBS",
+"name": "Biblia del Jubileo",
+"lang": "es",
+"lang_label": "Español (ES)"
+},
+{
+"code": "JERV",
+"name": "Japanese Bible: Easy-to-Read Version",
+"lang": "ja",
+"lang_label": "日本語 (JA)"
+},
+{
+"code": "JLB",
+"name": "Japanese Living Bible",
+"lang": "ja",
+"lang_label": "日本語 (JA)"
+},
+{
+"code": "JUB",
+"name": "Jubilee Bible 2000",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "KAR",
+"name": "Hungarian Károli",
+"lang": "hu",
+"lang_label": "Magyar (HU)"
+},
+{
+"code": "KEK",
+"name": "Kekchi",
+"lang": "kek",
+"lang_label": "Kekchi (KEK)"
+},
+{
+"code": "KERV",
+"name": "Kannada Holy Bible: Easy-to-Read Version",
+"lang": "kn",
+"lang_label": "ಕನ್ನಡ (KN)"
+},
+{
+"code": "KJ21",
+"name": "21st Century King James Version",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "KJV",
+"name": "King James Version",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "KLB",
+"name": "Korean Living Bible",
+"lang": "ko",
+"lang_label": "한국어 (KO)"
+},
+{
+"code": "KOERV",
+"name": "Korean Bible: Easy-to-Read Version",
+"lang": "ko",
+"lang_label": "한국어 (KO)"
+},
+{
+"code": "KSS",
+"name": "Kurdi Sorani Standard",
+"lang": "ckb",
+"lang_label": "كوردی سۆرانی (CKB)"
+},
+{
+"code": "LB",
+"name": "En Levende Bok",
+"lang": "no",
+"lang_label": "Norsk (NO)"
+},
+{
+"code": "LBLA",
+"name": "La Biblia de las Américas",
+"lang": "es",
+"lang_label": "Español (ES)"
+},
+{
+"code": "LCB",
+"name": "Endagaano Enkadde nʼEndagaano Empya",
+"lang": "lg",
+"lang_label": "Luganda (LG)"
+},
+{
+"code": "LEB",
+"name": "Lexham English Bible",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "LND",
+"name": "La Nuova Diodati",
+"lang": "it",
+"lang_label": "Italiano (IT)"
+},
+{
+"code": "LSB",
+"name": "Legacy Standard Bible",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "LSG",
+"name": "Louis Segond",
+"lang": "fr",
+"lang_label": "Français (FR)"
+},
+{
+"code": "LUTH1545",
+"name": "Luther Bibel 1545",
+"lang": "de",
+"lang_label": "Deutsch (DE)"
+},
+{
+"code": "MAORI",
+"name": "Maori Bible",
+"lang": "mi",
+"lang_label": "Māori (MI)"
+},
+{
+"code": "MBBTAG",
+"name": "Magandang Balita Biblia",
+"lang": "tl",
+"lang_label": "Tagalog (TL)"
+},
+{
+"code": "MBBTAG-DC",
+"name": "Magandang Balita Biblia (with Deuterocanon)",
+"lang": "tl",
+"lang_label": "Tagalog (TL)"
+},
+{
+"code": "MEV",
+"name": "Modern English Version",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "MNT",
+"name": "Macedonian New Testament",
+"lang": "mk",
+"lang_label": "Македонски (MK)"
+},
+{
+"code": "MOUNCE",
+"name": "Mounce Reverse Interlinear New Testament",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "MSG",
+"name": "The Message",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "MTDS",
+"name": "Mushuj Testamento Diospaj Shimi",
+"lang": "qu",
+"lang_label": "Quichua (QU)"
+},
+{
+"code": "MVC",
+"name": "Mam, Central",
+"lang": "mvc",
+"lang_label": "Mam, Central (MVC)"
+},
+{
+"code": "MVJ",
+"name": "Mam de Todos Santos Chuchumatán",
+"lang": "mvj",
+"lang_label": "Mam, Todos Santos (MVJ)"
+},
+{
+"code": "NA-TWI",
+"name": "Nkwa Asem",
+"lang": "twi",
+"lang_label": "Twi (TWI)"
+},
+{
+"code": "NABRE",
+"name": "New American Bible (Revised Edition)",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "NASB",
+"name": "New American Standard Bible",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "NASB1995",
+"name": "New American Standard Bible 1995",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "NAV",
+"name": "Ketab El Hayat",
+"lang": "ar",
+"lang_label": "العربية (AR)"
+},
+{
+"code": "NBLA",
+"name": "Nueva Biblia de las Américas",
+"lang": "es",
+"lang_label": "Español (ES)"
+},
+{
+"code": "NBTN",
+"name": "Ne Bibliaj Tik Nawat",
+"lang": "ppl",
+"lang_label": "Nawat (PPL)"
+},
+{
+"code": "NBV",
+"name": "Nueva Biblia Viva",
+"lang": "es",
+"lang_label": "Español (ES)"
+},
+{
+"code": "NCA",
+"name": "New Chhattisgarhi Translation (नवां नियम छत्तीसगढ़ी)",
+"lang": "hne",
+"lang_label": "Chhattisgarhi (HNE)"
+},
+{
+"code": "NCB",
+"name": "New Catholic Bible",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "NCV",
+"name": "New Century Version",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "NEG1979",
+"name": "Nouvelle Edition de Genève – NEG1979",
+"lang": "fr",
+"lang_label": "Français (FR)"
+},
+{
+"code": "NET",
+"name": "New English Translation",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "NGU",
+"name": "Náhuatl de Guerrero",
+"lang": "ngu",
+"lang_label": "Náhuatl de Guerrero (NGU)"
+},
+{
+"code": "NGU-DE",
+"name": "Neue Genfer Übersetzung",
+"lang": "de",
+"lang_label": "Deutsch (DE)"
+},
+{
+"code": "NIRV",
+"name": "New International Reader&#039;s Version",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "NIV",
+"name": "New International Version",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "NIVUK",
+"name": "New International Version - UK",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "NKJV",
+"name": "New King James Version",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "NLT",
+"name": "New Living Translation",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "NLV",
+"name": "New Life Version",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "NMB",
+"name": "New Matthew Bible",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "NOG",
+"name": "Names of God Bible",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "NP",
+"name": "Nowe Przymierze",
+"lang": "pl",
+"lang_label": "Polski (PL)"
+},
+{
+"code": "NPK",
+"name": "Nádej pre kazdého",
+"lang": "sk",
+"lang_label": "Slovenčina (SK)"
+},
+{
+"code": "NR1994",
+"name": "Nuova Riveduta 1994",
+"lang": "it",
+"lang_label": "Italiano (IT)"
+},
+{
+"code": "NR2006",
+"name": "Nuova Riveduta 2006",
+"lang": "it",
+"lang_label": "Italiano (IT)"
+},
+{
+"code": "NRSVA",
+"name": "New Revised Standard Version, Anglicised",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "NRSVACE",
+"name": "New Revised Standard Version, Anglicised Catholic Edition",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "NRSVCE",
+"name": "New Revised Standard Version Catholic Edition",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "NRSVUE",
+"name": "New Revised Standard Version Updated Edition",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "NRT",
+"name": "New Russian Translation",
+"lang": "ru",
+"lang_label": "Русский (RU)"
+},
+{
+"code": "NSP",
+"name": "New Serbian Translation",
+"lang": "sr",
+"lang_label": "Српски (SR)"
+},
+{
+"code": "NT-HU",
+"name": "Hungarian New Translation",
+"lang": "hu",
+"lang_label": "Magyar (HU)"
+},
+{
+"code": "NTFE",
+"name": "New Testament for Everyone",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "NTLH",
+"name": "Nova Traduҫão na Linguagem de Hoje 2000",
+"lang": "pt",
+"lang_label": "Português (PT)"
+},
+{
+"code": "NTLR",
+"name": "Nouă Traducere În Limba Română",
+"lang": "ro",
+"lang_label": "Română (RO)"
+},
+{
+"code": "NTV",
+"name": "Nueva Traducción Viviente",
+"lang": "es",
+"lang_label": "Español (ES)"
+},
+{
+"code": "NTV-BIBLE",
+"name": "New Thai Version",
+"lang": "th",
+"lang_label": "ภาษาไทย (TH)"
+},
+{
+"code": "NUB",
+"name": "nuBibeln (Swedish Contemporary Bible)",
+"lang": "sv",
+"lang_label": "Svenska (SV)"
+},
+{
+"code": "NVB",
+"name": "New Vietnamese Bible",
+"lang": "vi",
+"lang_label": "Tiêng Viêt (VI)"
+},
+{
+"code": "NVI",
+"name": "Nueva Versión Internacional",
+"lang": "es",
+"lang_label": "Español (ES)"
+},
+{
+"code": "NVI-PT",
+"name": "Nova Versão Internacional",
+"lang": "pt",
+"lang_label": "Português (PT)"
+},
+{
+"code": "NVT",
+"name": "Nova Versão Transformadora",
+"lang": "pt",
+"lang_label": "Português (PT)"
+},
+{
+"code": "OJB",
+"name": "Orthodox Jewish Bible",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "OL",
+"name": "O Livro",
+"lang": "pt",
+"lang_label": "Português (PT)"
+},
+{
+"code": "PDT",
+"name": "Palabra de Dios para Todos",
+"lang": "es",
+"lang_label": "Español (ES)"
+},
+{
+"code": "PHILLIPS",
+"name": "J.B. Phillips New Testament",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "QUT",
+"name": "Quiché, Centro Occidental",
+"lang": "qut",
+"lang_label": "Quiché, Centro Occidenta (QUT)"
+},
+{
+"code": "R1933",
+"name": "Raamattu 1933/38",
+"lang": "fi",
+"lang_label": "Suomi (FI)"
+},
+{
+"code": "RCU17SS",
+"name": "Revised Chinese Union Version (Simplified Script) Shen Edition",
+"lang": "zh",
+"lang_label": "汉语 (ZH)"
+},
+{
+"code": "RCU17TS",
+"name": "Revised Chinese Union Version (Traditional Script) Shen Edition",
+"lang": "zh",
+"lang_label": "汉语 (ZH)"
+},
+{
+"code": "REIMER",
+"name": "Reimer 2001",
+"lang": "nds",
+"lang_label": "Plautdietsch (NDS)"
+},
+{
+"code": "RGT",
+"name": "Revised Geneva Translation",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "RMNN",
+"name": "Cornilescu 1924 - Revised 2010, 2014",
+"lang": "ro",
+"lang_label": "Română (RO)"
+},
+{
+"code": "RSV",
+"name": "Revised Standard Version",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "RSVCE",
+"name": "Revised Standard Version Catholic Edition",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "RUSV",
+"name": "Russian Synodal Version",
+"lang": "ru",
+"lang_label": "Русский (RU)"
+},
+{
+"code": "RVA",
+"name": "Reina-Valera Antigua",
+"lang": "es",
+"lang_label": "Español (ES)"
+},
+{
+"code": "RVA-2015",
+"name": "Reina Valera Actualizada",
+"lang": "es",
+"lang_label": "Español (ES)"
+},
+{
+"code": "RVC",
+"name": "Reina Valera Contemporánea",
+"lang": "es",
+"lang_label": "Español (ES)"
+},
+{
+"code": "RVR1960",
+"name": "Reina-Valera 1960",
+"lang": "es",
+"lang_label": "Español (ES)"
+},
+{
+"code": "RVR1977",
+"name": "Reina Valera Revisada",
+"lang": "es",
+"lang_label": "Español (ES)"
+},
+{
+"code": "RVR1995",
+"name": "Reina-Valera 1995",
+"lang": "es",
+"lang_label": "Español (ES)"
+},
+{
+"code": "SBLGNT",
+"name": "SBL Greek New Testament",
+"lang": "grc",
+"lang_label": "Κοινη (GRC)"
+},
+{
+"code": "SCH1951",
+"name": "Schlachter 1951",
+"lang": "de",
+"lang_label": "Deutsch (DE)"
+},
+{
+"code": "SCH2000",
+"name": "Schlachter 2000",
+"lang": "de",
+"lang_label": "Deutsch (DE)"
+},
+{
+"code": "SFB",
+"name": "Svenska Folkbibeln",
+"lang": "sv",
+"lang_label": "Svenska (SV)"
+},
+{
+"code": "SFB15",
+"name": "Svenska Folkbibeln 2015",
+"lang": "sv",
+"lang_label": "Svenska (SV)"
+},
+{
+"code": "SG21",
+"name": "Segond 21",
+"lang": "fr",
+"lang_label": "Français (FR)"
+},
+{
+"code": "SHB",
+"name": "Saral Hindi Bible",
+"lang": "hi",
+"lang_label": "हिन्दी (HI)"
+},
+{
+"code": "SHP",
+"name": "Biblija: suvremeni hrvatski prijevod",
+"lang": "hr",
+"lang_label": "Hrvatski (HR)"
+},
+{
+"code": "SNC",
+"name": "Slovo na cestu",
+"lang": "cs",
+"lang_label": "Čeština (CS)"
+},
+{
+"code": "SND",
+"name": "Ang Salita ng Diyos",
+"lang": "tl",
+"lang_label": "Tagalog (TL)"
+},
+{
+"code": "SNT",
+"name": "Neno: Bibilia Takatifu",
+"lang": "sw",
+"lang_label": "Kiswahili (SW)"
+},
+{
+"code": "SOM",
+"name": "Somali Bible",
+"lang": "so",
+"lang_label": "Somali (SO)"
+},
+{
+"code": "SRV-BRG",
+"name": "Spanish Blue Red and Gold Letter Edition",
+"lang": "es",
+"lang_label": "Español (ES)"
+},
+{
+"code": "SV1917",
+"name": "Svenska 1917",
+"lang": "sv",
+"lang_label": "Svenska (SV)"
+},
+{
+"code": "SVL",
+"name": "Swedish New Living Bible (Nya Levande Bibeln)",
+"lang": "sv",
+"lang_label": "Svenska (SV)"
+},
+{
+"code": "SZ-PL",
+"name": "Słowo Życia",
+"lang": "pl",
+"lang_label": "Polski (PL)"
+},
+{
+"code": "TERV",
+"name": "Telugu Holy Bible: Easy-to-Read Version",
+"lang": "te",
+"lang_label": "తెలుగు (TE)"
+},
+{
+"code": "THGNT",
+"name": "Tyndale House Greek New Testament",
+"lang": "grc",
+"lang_label": "Κοινη (GRC)"
+},
+{
+"code": "TKU",
+"name": "Agano Jipya: Tafsiri ya Kusoma-Kwa-Urahisi",
+"lang": "sw",
+"lang_label": "Kiswahili (SW)"
+},
+{
+"code": "TLA",
+"name": "Traducción en lenguaje actual",
+"lang": "es",
+"lang_label": "Español (ES)"
+},
+{
+"code": "TLB",
+"name": "Living Bible",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "TLV",
+"name": "Tree of Life Version",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "TNCV",
+"name": "Thai New Contemporary Bible",
+"lang": "th",
+"lang_label": "ภาษาไทย (TH)"
+},
+{
+"code": "TR1550",
+"name": "1550 Stephanus New Testament",
+"lang": "grc",
+"lang_label": "Κοινη (GRC)"
+},
+{
+"code": "TR1894",
+"name": "1894 Scrivener New Testament",
+"lang": "grc",
+"lang_label": "Κοινη (GRC)"
+},
+{
+"code": "UBG",
+"name": "Updated Gdańsk Bible",
+"lang": "pl",
+"lang_label": "Polski (PL)"
+},
+{
+"code": "UKR",
+"name": "Ukrainian Bible",
+"lang": "uk",
+"lang_label": "Українська (UK)"
+},
+{
+"code": "USP",
+"name": "Uspanteco",
+"lang": "usp",
+"lang_label": "Uspanteco (USP)"
+},
+{
+"code": "VFL",
+"name": "Portuguese New Testament: Easy-to-Read Version",
+"lang": "pt",
+"lang_label": "Português (PT)"
+},
+{
+"code": "VKF",
+"name": "Nouvo Testaman: Vèsyon Kreyòl Fasil",
+"lang": "ht",
+"lang_label": "Kreyòl ayisyen (HT)"
+},
+{
+"code": "VOICE",
+"name": "The Voice",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "VULGATE",
+"name": "Biblia Sacra Vulgata",
+"lang": "la",
+"lang_label": "Latina (LA)"
+},
+{
+"code": "WE",
+"name": "Worldwide English (New Testament)",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "WEB",
+"name": "World English Bible",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "WHNU",
+"name": "1881 Westcott-Hort New Testament",
+"lang": "grc",
+"lang_label": "Κοινη (GRC)"
+},
+{
+"code": "WLC",
+"name": "The Westminster Leningrad Codex",
+"lang": "he",
+"lang_label": "עברית (HE)"
+},
+{
+"code": "WYC",
+"name": "Wycliffe Bible",
+"lang": "en",
+"lang_label": "English (EN)"
+},
+{
+"code": "YLT",
+"name": "Young&#039;s Literal Translation",
+"lang": "en",
+"lang_label": "English (EN)"
+}
+]
