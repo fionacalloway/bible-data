@@ -5,7 +5,12 @@ dari BibleGateway satu pasal per request, lalu dinormalisasi ke satu kontrak JSO
 siap di-*host* di CDN.
 
 Repo ini berisi **data + pipeline**; aplikasi Android-nya tidak ada di sini.
-Kontrak output: [`SCHEMA.md`](SCHEMA.md). Cara deploy: [`DEPLOY.md`](DEPLOY.md).
+Dokumentasi:
+
+- [`SCHEMA.md`](SCHEMA.md) — kontrak JSON (field, tipe, urutan, validasi)
+- [`USAGE.md`](USAGE.md) — referensi pemakaian untuk klien + contoh kode
+- [`DEPLOY.md`](DEPLOY.md) — prosedur deploy CDN, verifikasi, rollback
+- [`examples/`](examples/) — klien Python, JavaScript, Kotlin/Android
 
 ---
 
@@ -33,6 +38,8 @@ pipeline/              # KONVERSI
 └── prepare_deploy.py  # tambah _headers, robots.txt, manifest.json ke dist/
 
 scrape_all.py          # inti scraper (parse DOM, range pasal, append resume)
+scrape_versions.py     # CLI scraper katalog 233 versi
+pipeline/queue_daemon.sh  # crawl sopan + rebuild + redeploy + commit per batch
 scrape_versions.py     # CLI: scrape semua versi yang belum ada di data/
 repair_fetch.py        # util re-fetch satu pasal (dipakai saat repair data)
 ```
